@@ -1,0 +1,6 @@
+{
+  "name": "LUMIÈRE – Modern Dining & Kitchen",
+  "description": "An experience beyond dining. Modern European-Indian fine dining restaurant featuring seasonal tasting menus, online table reservations, private dining enquiries, and curated hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
